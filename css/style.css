@@ -1,0 +1,4 @@
+@import "reset.css";/* сбрoc настроек браузера */
+/* @import "fonts.css";  */
+@import "conten.css"; /* контент / содержимое  */
+@import "adaptive.css";/* адаптивность */

@@ -1,0 +1,22 @@
+html, body{ height: 100%;}
+
+.wu {
+  width: 100px;  
+  height: 100px;
+}
+
+.wei {
+    width: 100px;  
+  height: 100px;
+}
+
+.wu_wei {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.ggg {
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+}
